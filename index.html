@@ -121,8 +121,31 @@ header {
 .store-btn:hover { background:rgba(0,200,255,0.12);border-color:var(--cyan);color:#fff; }
 .store-btn.bbb { color:var(--gold);border-color:rgba(255,200,64,0.4); }
 .store-btn.bbb:hover { background:rgba(255,200,64,0.12);border-color:var(--gold); }
-.store-btn.yt { color:var(--purple);border-color:rgba(176,96,255,0.4); }
+.store-btn.yt {
+  color:var(--purple);border-color:rgba(176,96,255,0.4);
+  position:relative;overflow:hidden;
+  animation:ctaPulse 2.2s ease-in-out infinite;
+}
 .store-btn.yt:hover { background:rgba(176,96,255,0.12);border-color:var(--purple); }
+.store-btn.yt::after {
+  content:'';position:absolute;top:0;left:-150%;
+  width:60%;height:100%;
+  background:linear-gradient(120deg, transparent, rgba(255,255,255,0.55), transparent);
+  animation:ctaShine 2.6s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes ctaPulse {
+  0%, 100% { filter:drop-shadow(0 0 3px rgba(176,96,255,0.55)) drop-shadow(0 0 8px rgba(176,96,255,0.25)); }
+  50% { filter:drop-shadow(0 0 9px rgba(176,96,255,0.95)) drop-shadow(0 0 22px rgba(176,96,255,0.55)); }
+}
+@keyframes ctaShine {
+  0% { left:-150%; }
+  55% { left:150%; }
+  100% { left:150%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .store-btn.yt, .store-btn.yt::after { animation:none; }
+}
 .store-note { text-align:center;font-size:0.68rem;color:var(--muted);margin-top:0.9rem;letter-spacing:0.03em; }
 .catalog-badge {
   display:inline-block;margin-top:0.6rem;font-size:0.55rem;
