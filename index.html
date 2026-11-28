@@ -539,6 +539,42 @@ canvas#viz { display:block;width:100%;height:120px; }
           <span class="mood-desc">Clics de mandíbula + explosión ácida</span>
           <span class="mood-tag">Sonido · Sin copyright</span>
         </button>
+        <button class="mood-btn" data-mood="lobo_alfa" onclick="selectMood(this)">
+          <span class="mood-icon">🐺</span>
+          <span class="mood-name">Aullido del Lobo Alfa</span>
+          <span class="mood-desc">Gruñido ascendente + aullido + ladrido</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="ajolote" onclick="selectMood(this)">
+          <span class="mood-icon">🦎</span>
+          <span class="mood-name">Croar del Ajolote</span>
+          <span class="mood-desc">Burbujeo acuático + croar suave</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="trex" onclick="selectMood(this)">
+          <span class="mood-icon">🦖</span>
+          <span class="mood-name">Rugido del T-Rex Primordial</span>
+          <span class="mood-desc">Rugido colosal + mordisco óseo</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="origami" onclick="selectMood(this)">
+          <span class="mood-icon">🐉</span>
+          <span class="mood-name">Pliegue del Dragón Origami</span>
+          <span class="mood-desc">Crujido de papel + silbido de espada</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="arbol_ancestral" onclick="selectMood(this)">
+          <span class="mood-icon">🌳</span>
+          <span class="mood-name">Crujido del Titán del Robledal</span>
+          <span class="mood-desc">Madera + retumbo de tierra + hojas</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="orca" onclick="selectMood(this)">
+          <span class="mood-icon">🐋</span>
+          <span class="mood-name">Canto Abisal de la Orca</span>
+          <span class="mood-desc">Ecolocalización + canto + splash</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
       </div>
     </div>
 
@@ -557,6 +593,79 @@ canvas#viz { display:block;width:100%;height:120px; }
           <span class="mood-name">Juicio Celeste del Lobo Alfa</span>
           <span class="mood-desc">Escarcha + carga creciente + descarga eléctrica final</span>
           <span class="mood-tag">Sonido original · Bestias Génesis</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- SONIDOS DE ATAQUE (NIVEL 1) -->
+    <div class="panel">
+      <p class="panel-title">Sonidos de Ataque (Nivel 1)</p>
+      <div class="mood-grid" id="attackGrid">
+        <button class="mood-btn" data-mood="lagarto_ataque" onclick="selectMood(this)">
+          <span class="mood-icon">🦎</span>
+          <span class="mood-name">Mordisco del Lagarto</span>
+          <span class="mood-desc">Latigazo de cola + mordisco</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="abeja_ataque" onclick="selectMood(this)">
+          <span class="mood-icon">🐝</span>
+          <span class="mood-name">Picotazo de la Abeja</span>
+          <span class="mood-desc">Aguijón agudo con distorsión</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="dragon_ataque" onclick="selectMood(this)">
+          <span class="mood-icon">🐉</span>
+          <span class="mood-name">Zarpazo del Dragón Primordial</span>
+          <span class="mood-desc">Zarpazo metálico + mordisco grave</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="escarabajo_ataque" onclick="selectMood(this)">
+          <span class="mood-icon">🪲</span>
+          <span class="mood-name">Mandíbula del Escarabajo</span>
+          <span class="mood-desc">Clics de mandíbula + crujido</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="pangolin_ataque" onclick="selectMood(this)">
+          <span class="mood-icon">🦔</span>
+          <span class="mood-name">Zarpazo Acorazado del Pangolín</span>
+          <span class="mood-desc">Raspado de garras + golpe sordo</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="lobo_alfa_ataque" onclick="selectMood(this)">
+          <span class="mood-icon">🐺</span>
+          <span class="mood-name">Dentellada del Lobo Alfa</span>
+          <span class="mood-desc">Gruñido corto + dentellada</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="ajolote_ataque" onclick="selectMood(this)">
+          <span class="mood-icon">🦎</span>
+          <span class="mood-name">Mordisco del Ajolote</span>
+          <span class="mood-desc">Mordisco húmedo + burbuja</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="trex_ataque" onclick="selectMood(this)">
+          <span class="mood-icon">🦖</span>
+          <span class="mood-name">Mandíbula Brutal del T-Rex</span>
+          <span class="mood-desc">Mordisco brutal que rompe huesos</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="origami_ataque" onclick="selectMood(this)">
+          <span class="mood-icon">🐉</span>
+          <span class="mood-name">Tajo de la Espada Origami</span>
+          <span class="mood-desc">Tajo afilado de papel</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="arbol_ancestral_ataque" onclick="selectMood(this)">
+          <span class="mood-icon">🌳</span>
+          <span class="mood-name">Golpe de Rama del Titán del Robledal</span>
+          <span class="mood-desc">Golpe de rama + crujido de madera</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
+        </button>
+        <button class="mood-btn" data-mood="orca_ataque" onclick="selectMood(this)">
+          <span class="mood-icon">🐋</span>
+          <span class="mood-name">Coletazo de la Orca</span>
+          <span class="mood-desc">Coletazo con splash + mordisco</span>
+          <span class="mood-tag">Sonido · Sin copyright</span>
         </button>
       </div>
     </div>
@@ -760,7 +869,15 @@ const RUTA_IMG = 'Imagen/Bestias_Génesis_';
 const RUTA_MP3 = 'MP3/Bestias_Génesis_';
 
 // Duración (segundos) de cada sonido de bestia — se usa para el render offline a MP3
-const DURACION_BESTIA = { lagarto:1.3, abeja:1.2, dragon:2.1, escarabajo:1.3, carga_electrica:2.0, juicio_celeste_alfa:3.65 };
+const DURACION_BESTIA = {
+  lagarto:1.3, abeja:1.2, dragon:2.1, escarabajo:1.3, carga_electrica:2.0, juicio_celeste_alfa:3.65,
+  // ── Sonidos de Bestia añadidos ──
+  lobo_alfa:1.6, ajolote:1.1, trex:2.3, origami:1.0, arbol_ancestral:1.8, orca:1.9,
+  // ── Sonidos de Ataque (Nivel 1) — golpe básico, cortos y secos ──
+  lagarto_ataque:0.35, abeja_ataque:0.25, dragon_ataque:0.45, escarabajo_ataque:0.35,
+  pangolin_ataque:0.4, lobo_alfa_ataque:0.4, ajolote_ataque:0.35, trex_ataque:0.5,
+  origami_ataque:0.35, arbol_ancestral_ataque:0.45, orca_ataque:0.4,
+};
 
 // Los sonidos de una sola bestia llevan reverb y necesitan 0.5s extra de colchón
 // para que la cola no se corte. Los sonidos de habilidad (pensados para loopear
@@ -833,6 +950,42 @@ const MOODS = {
     type:'creature', beast:'escarabajo',
     colors:['#9fd84a','#5a8f1f','#1a2a05'],
   },
+  lobo_alfa: {
+    name:'Aullido del Lobo Alfa', key:'—', time:'—', bpm:'—',
+    subtitle:'Sonido de Bestia · Lobo Alfa', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'lobo_alfa',
+    colors:['#9fd0ff','#5a7fdc','#0a1230'],
+  },
+  ajolote: {
+    name:'Croar del Ajolote', key:'—', time:'—', bpm:'—',
+    subtitle:'Sonido de Bestia · Ajolote de las Aguas', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'ajolote',
+    colors:['#ff9ecb','#ff5fa0','#2a0a1c'],
+  },
+  trex: {
+    name:'Rugido del T-Rex Primordial', key:'—', time:'—', bpm:'—',
+    subtitle:'Sonido de Bestia · T-Rex Primordial', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'trex',
+    colors:['#ff6a3d','#9a3a10','#2a0f02'],
+  },
+  origami: {
+    name:'Pliegue del Dragón Origami', key:'—', time:'—', bpm:'—',
+    subtitle:'Sonido de Bestia · Dragón Origami', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'origami',
+    colors:['#ffffff','#ffd166','#2a2210'],
+  },
+  arbol_ancestral: {
+    name:'Crujido del Titán del Robledal', key:'—', time:'—', bpm:'—',
+    subtitle:'Sonido de Bestia · Titán del Robledal', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'arbol_ancestral',
+    colors:['#6b8f3a','#3c5a1e','#141f08'],
+  },
+  orca: {
+    name:'Canto Abisal de la Orca', key:'—', time:'—', bpm:'—',
+    subtitle:'Sonido de Bestia · Orca Abisal', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'orca',
+    colors:['#2a9fd8','#0d5a8a','#051a28'],
+  },
   // ── Sonidos de Habilidades: mismo motor que las bestias, pero pensados para
   // loopear en el motor del juego (sin reverb, duración exacta sin colchón) ──
   carga_electrica: {
@@ -846,6 +999,75 @@ const MOODS = {
     subtitle:'Habilidad · 2,7 s de carga glacial y descarga final', tag:'Sonido original · Bestias Génesis',
     type:'creature', beast:'juicio_celeste_alfa',
     colors:['#a8f5ff','#636bff','#0a1e3f'],
+  },
+  // ── Sonidos de Ataque (Nivel 1): el golpe básico que ya tiene cada
+  // Bestia desde el nivel 1, no la habilidad especial — mismo motor,
+  // pero cortos y secos, sin la cola larga del sonido de criatura ──
+  lagarto_ataque: {
+    name:'Mordisco del Lagarto', key:'—', time:'—', bpm:'—',
+    subtitle:'Ataque Nivel 1 · Lagarto', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'lagarto_ataque',
+    colors:['#20d888','#0fae6e','#063d28'],
+  },
+  abeja_ataque: {
+    name:'Picotazo de la Abeja', key:'—', time:'—', bpm:'—',
+    subtitle:'Ataque Nivel 1 · Abeja', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'abeja_ataque',
+    colors:['#ffd166','#ff9d00','#2a2000'],
+  },
+  dragon_ataque: {
+    name:'Zarpazo del Dragón Primordial', key:'—', time:'—', bpm:'—',
+    subtitle:'Ataque Nivel 1 · Dragón Primordial', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'dragon_ataque',
+    colors:['#ff4d4d','#ff8c00','#300505'],
+  },
+  escarabajo_ataque: {
+    name:'Mandíbula del Escarabajo', key:'—', time:'—', bpm:'—',
+    subtitle:'Ataque Nivel 1 · Escarabajo Bombardero', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'escarabajo_ataque',
+    colors:['#9fd84a','#5a8f1f','#1a2a05'],
+  },
+  pangolin_ataque: {
+    name:'Zarpazo Acorazado del Pangolín', key:'—', time:'—', bpm:'—',
+    subtitle:'Ataque Nivel 1 · Pangolín de Obsidiana', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'pangolin_ataque',
+    colors:['#42e5cb','#347f79','#102b2d'],
+  },
+  lobo_alfa_ataque: {
+    name:'Dentellada del Lobo Alfa', key:'—', time:'—', bpm:'—',
+    subtitle:'Ataque Nivel 1 · Lobo Alfa', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'lobo_alfa_ataque',
+    colors:['#9fd0ff','#5a7fdc','#0a1230'],
+  },
+  ajolote_ataque: {
+    name:'Mordisco del Ajolote', key:'—', time:'—', bpm:'—',
+    subtitle:'Ataque Nivel 1 · Ajolote de las Aguas', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'ajolote_ataque',
+    colors:['#ff9ecb','#ff5fa0','#2a0a1c'],
+  },
+  trex_ataque: {
+    name:'Mandíbula Brutal del T-Rex', key:'—', time:'—', bpm:'—',
+    subtitle:'Ataque Nivel 1 · T-Rex Primordial', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'trex_ataque',
+    colors:['#ff6a3d','#9a3a10','#2a0f02'],
+  },
+  origami_ataque: {
+    name:'Tajo de la Espada Origami', key:'—', time:'—', bpm:'—',
+    subtitle:'Ataque Nivel 1 · Dragón Origami', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'origami_ataque',
+    colors:['#ffffff','#ffd166','#2a2210'],
+  },
+  arbol_ancestral_ataque: {
+    name:'Golpe de Rama del Titán del Robledal', key:'—', time:'—', bpm:'—',
+    subtitle:'Ataque Nivel 1 · Titán del Robledal', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'arbol_ancestral_ataque',
+    colors:['#6b8f3a','#3c5a1e','#141f08'],
+  },
+  orca_ataque: {
+    name:'Coletazo de la Orca', key:'—', time:'—', bpm:'—',
+    subtitle:'Ataque Nivel 1 · Orca Abisal', tag:'Sonido · Sin copyright',
+    type:'creature', beast:'orca_ataque',
+    colors:['#2a9fd8','#0d5a8a','#051a28'],
   },
   dark: {
     name:'Cripta de las Sombras', key:'D min', time:'3/4', bpm:72,
@@ -1617,6 +1839,23 @@ async function buildCreatureSound(beastKey, dest) {
     else if(beastKey === 'dragon') buildDragonSound(reverb, t0, guardar);
     else if(beastKey === 'escarabajo') buildEscarabajoSound(reverb, t0, guardar);
     else if(beastKey === 'juicio_celeste_alfa') buildJuicioCelesteAlfaSound(reverb, t0, guardar);
+    else if(beastKey === 'lobo_alfa') buildLoboAlfaSound(reverb, t0, guardar);
+    else if(beastKey === 'ajolote') buildAjoloteSound(reverb, t0, guardar);
+    else if(beastKey === 'trex') buildTrexSound(reverb, t0, guardar);
+    else if(beastKey === 'origami') buildOrigamiSound(reverb, t0, guardar);
+    else if(beastKey === 'arbol_ancestral') buildArbolAncestralSound(reverb, t0, guardar);
+    else if(beastKey === 'orca') buildOrcaSound(reverb, t0, guardar);
+    else if(beastKey === 'lagarto_ataque') buildLagartoAtaqueSound(reverb, t0, guardar);
+    else if(beastKey === 'abeja_ataque') buildAbejaAtaqueSound(reverb, t0, guardar);
+    else if(beastKey === 'dragon_ataque') buildDragonAtaqueSound(reverb, t0, guardar);
+    else if(beastKey === 'escarabajo_ataque') buildEscarabajoAtaqueSound(reverb, t0, guardar);
+    else if(beastKey === 'pangolin_ataque') buildPangolinAtaqueSound(reverb, t0, guardar);
+    else if(beastKey === 'lobo_alfa_ataque') buildLoboAlfaAtaqueSound(reverb, t0, guardar);
+    else if(beastKey === 'ajolote_ataque') buildAjoloteAtaqueSound(reverb, t0, guardar);
+    else if(beastKey === 'trex_ataque') buildTrexAtaqueSound(reverb, t0, guardar);
+    else if(beastKey === 'origami_ataque') buildOrigamiAtaqueSound(reverb, t0, guardar);
+    else if(beastKey === 'arbol_ancestral_ataque') buildArbolAncestralAtaqueSound(reverb, t0, guardar);
+    else if(beastKey === 'orca_ataque') buildOrcaAtaqueSound(reverb, t0, guardar);
     else throw new Error('Bestia desconocida: '+beastKey);
     return reverb;
   } catch(e) {
@@ -1850,6 +2089,379 @@ function buildCargaElectricaSound(dest, t0, guardar) {
   sizzleGain.gain.linearRampToValueAtTime(0.05, t0 + 1.6);
   sizzleGain.gain.linearRampToValueAtTime(0, t0 + DURACION);
   sizzle.stop(t0 + DURACION);
+}
+
+// ═══════════════════════════════════════════════════════
+// 🆕 SONIDOS DE BESTIAS NUEVAS (mismo motor Tone.js que las de arriba)
+// ═══════════════════════════════════════════════════════
+
+// 🐺 Lobo Alfa — gruñido grave ascendente + aullido + ladrido final
+function buildLoboAlfaSound(dest, t0, guardar) {
+  const growlGain = guardar(new Tone.Gain(0));
+  const growlFilter = guardar(new Tone.Filter({ type:'lowpass', frequency:500, Q:1 }));
+  growlGain.chain(growlFilter, dest);
+  const growlOsc = guardar(new Tone.Oscillator({ type:'sawtooth', frequency:110 })).connect(growlGain);
+  growlOsc.start(t0);
+  growlGain.gain.setValueAtTime(0, t0);
+  growlGain.gain.linearRampToValueAtTime(0.4, t0 + 0.15);
+  growlGain.gain.linearRampToValueAtTime(0.25, t0 + 0.45);
+  growlOsc.frequency.exponentialRampToValueAtTime(90, t0 + 0.45);
+  growlGain.gain.linearRampToValueAtTime(0, t0 + 0.55);
+  growlOsc.stop(t0 + 0.6);
+
+  const howl = guardar(new Tone.Synth({
+    oscillator:{ type:'sawtooth' },
+    envelope:{ attack:0.25, decay:0.3, sustain:0.7, release:0.4 }, volume:-8
+  })).connect(dest);
+  const howlTime = t0 + 0.55;
+  howl.triggerAttack(330, howlTime);
+  howl.frequency.exponentialRampToValueAtTime(660, howlTime + 0.4);
+  howl.frequency.linearRampToValueAtTime(610, howlTime + 0.85);
+  howl.triggerRelease(howlTime + 1.0);
+
+  const bark = guardar(new Tone.Synth({
+    oscillator:{ type:'square' },
+    envelope:{ attack:0.001, decay:0.08, sustain:0, release:0.04 }, volume:-7
+  })).connect(dest);
+  bark.triggerAttackRelease(220, '16n', howlTime + 1.35);
+}
+
+// 🦎💧 Ajolote de las Aguas — burbujeo acuático + croar suave + chirrido final
+function buildAjoloteSound(dest, t0, guardar) {
+  const bubbleGain = guardar(new Tone.Gain(0.18)).connect(dest);
+  const bubbleFilter = guardar(new Tone.Filter({ type:'bandpass', frequency:900, Q:3 })).connect(bubbleGain);
+  const bubbleNoise = guardar(new Tone.Noise('pink')).connect(bubbleFilter);
+  bubbleNoise.start(t0);
+  bubbleFilter.frequency.setValueAtTime(900, t0);
+  bubbleFilter.frequency.linearRampToValueAtTime(1400, t0 + 0.2);
+  bubbleFilter.frequency.linearRampToValueAtTime(700, t0 + 0.4);
+  bubbleFilter.frequency.linearRampToValueAtTime(1200, t0 + 0.6);
+  bubbleNoise.stop(t0 + 0.65);
+
+  const croak = guardar(new Tone.Synth({
+    oscillator:{ type:'sine' },
+    envelope:{ attack:0.02, decay:0.3, sustain:0.2, release:0.25 }, volume:-9
+  })).connect(dest);
+  const croakTime = t0 + 0.15;
+  croak.triggerAttack(180, croakTime);
+  croak.frequency.exponentialRampToValueAtTime(120, croakTime + 0.35);
+  croak.triggerRelease(croakTime + 0.4);
+
+  const chirp = guardar(new Tone.Synth({
+    oscillator:{ type:'triangle' },
+    envelope:{ attack:0.01, decay:0.12, sustain:0, release:0.08 }, volume:-12
+  })).connect(dest);
+  chirp.triggerAttackRelease(900, '32n', t0 + 0.62);
+}
+
+// 🦖 T-Rex Primordial — rugido colosal gravísimo + mordisco óseo brutal
+function buildTrexSound(dest, t0, guardar) {
+  const roarGain = guardar(new Tone.Gain(0));
+  const roarDist = guardar(new Tone.Distortion(0.45));
+  const roarFilter = guardar(new Tone.Filter({ type:'lowpass', frequency:750, Q:1 }));
+  roarGain.chain(roarFilter, roarDist, dest);
+  const roarOsc = guardar(new Tone.Oscillator({ type:'sawtooth', frequency:95 })).connect(roarGain);
+  const roarSub = guardar(new Tone.Oscillator({ type:'square', frequency:48 })).connect(roarGain);
+  roarOsc.start(t0); roarSub.start(t0);
+  roarGain.gain.setValueAtTime(0, t0);
+  roarGain.gain.linearRampToValueAtTime(0.7, t0 + 0.2);
+  roarOsc.frequency.exponentialRampToValueAtTime(42, t0 + 1.6);
+  roarSub.frequency.exponentialRampToValueAtTime(21, t0 + 1.6);
+  roarGain.gain.linearRampToValueAtTime(0, t0 + 1.85);
+  roarOsc.stop(t0 + 1.9); roarSub.stop(t0 + 1.9);
+
+  const bite = guardar(new Tone.MembraneSynth({
+    pitchDecay:0.2, octaves:6,
+    envelope:{ attack:0.001, decay:0.5, sustain:0, release:0.3 }, volume:-2
+  })).connect(dest);
+  bite.triggerAttackRelease('C1', '4n', t0 + 1.75);
+
+  const crack = guardar(new Tone.MetalSynth({
+    frequency:450, harmonicity:4.2, modulationIndex:20, resonance:2600, octaves:1.3,
+    envelope:{ attack:0.001, decay:0.18, release:0.08 }, volume:-10
+  })).connect(dest);
+  crack.triggerAttackRelease(450, '16n', t0 + 1.8);
+}
+
+// 🐉📄 Dragón Origami — crujido de papel plegándose + silbido metálico de la espada
+function buildOrigamiSound(dest, t0, guardar) {
+  const crinkleGain = guardar(new Tone.Gain(0)).connect(dest);
+  const crinkleFilter = guardar(new Tone.Filter({ type:'highpass', frequency:2200, Q:1 })).connect(crinkleGain);
+  const crinkleNoise = guardar(new Tone.Noise('white')).connect(crinkleFilter);
+  crinkleNoise.start(t0);
+  [0, 0.08, 0.15, 0.21].forEach(dt => {
+    crinkleGain.gain.setValueAtTime(0, t0 + dt);
+    crinkleGain.gain.linearRampToValueAtTime(0.22, t0 + dt + 0.01);
+    crinkleGain.gain.linearRampToValueAtTime(0, t0 + dt + 0.06);
+  });
+  crinkleNoise.stop(t0 + 0.35);
+
+  const swishFilter = guardar(new Tone.Filter({ type:'bandpass', frequency:3000, Q:1.2 })).connect(dest);
+  const swishEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.01, decay:0.25, sustain:0, release:0.1 })).connect(swishFilter);
+  const swishNoise = guardar(new Tone.Noise('white')).connect(swishEnv);
+  swishNoise.start(t0 + 0.3);
+  swishEnv.triggerAttackRelease(0.3, t0 + 0.3);
+  swishFilter.frequency.setValueAtTime(5200, t0 + 0.3);
+  swishFilter.frequency.exponentialRampToValueAtTime(1200, t0 + 0.55);
+  swishNoise.stop(t0 + 0.62);
+
+  const ping = guardar(new Tone.MetalSynth({
+    frequency:1600, harmonicity:8, modulationIndex:12, resonance:3800, octaves:1,
+    envelope:{ attack:0.001, decay:0.3, release:0.1 }, volume:-16
+  })).connect(dest);
+  ping.triggerAttackRelease(1600, '8n', t0 + 0.55);
+}
+
+// 🌳 Titán del Robledal — crujido de madera + retumbo de tierra + hojas al viento
+function buildArbolAncestralSound(dest, t0, guardar) {
+  const creakFilter = guardar(new Tone.Filter({ type:'bandpass', frequency:300, Q:4 })).connect(dest);
+  const creakEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.1, decay:0.6, sustain:0.3, release:0.4 })).connect(creakFilter);
+  const creakNoise = guardar(new Tone.Noise('brown')).connect(creakEnv);
+  creakNoise.start(t0);
+  creakEnv.triggerAttackRelease(0.9, t0);
+  creakFilter.frequency.setValueAtTime(220, t0);
+  creakFilter.frequency.linearRampToValueAtTime(420, t0 + 0.5);
+  creakFilter.frequency.linearRampToValueAtTime(180, t0 + 1.0);
+  creakNoise.stop(t0 + 1.1);
+
+  const thud = guardar(new Tone.MembraneSynth({
+    pitchDecay:0.08, octaves:4,
+    envelope:{ attack:0.001, decay:0.5, sustain:0, release:0.25 }, volume:-5
+  })).connect(dest);
+  thud.triggerAttackRelease('C1', '4n', t0 + 0.75);
+
+  const leavesGain = guardar(new Tone.Gain(0)).connect(dest);
+  const leavesFilter = guardar(new Tone.Filter({ type:'highpass', frequency:4500, Q:0.7 })).connect(leavesGain);
+  const leavesNoise = guardar(new Tone.Noise('white')).connect(leavesFilter);
+  leavesNoise.start(t0 + 0.9);
+  leavesGain.gain.setValueAtTime(0, t0 + 0.9);
+  leavesGain.gain.linearRampToValueAtTime(0.1, t0 + 1.1);
+  leavesGain.gain.linearRampToValueAtTime(0, t0 + 1.5);
+  leavesNoise.stop(t0 + 1.55);
+}
+
+// 🐋 Orca Abisal — clics de ecolocalización + canto grave ascendente + splash final
+function buildOrcaSound(dest, t0, guardar) {
+  const clicks = guardar(new Tone.MetalSynth({
+    frequency:2200, harmonicity:2.5, modulationIndex:10, resonance:4000, octaves:0.8,
+    envelope:{ attack:0.001, decay:0.02, release:0.01 }, volume:-16
+  })).connect(dest);
+  [0, 0.07, 0.13, 0.18, 0.22].forEach(dt => clicks.triggerAttackRelease(2200, '64n', t0 + dt));
+
+  const moan = guardar(new Tone.Synth({
+    oscillator:{ type:'sine' },
+    envelope:{ attack:0.3, decay:0.3, sustain:0.8, release:0.5 }, volume:-9
+  })).connect(dest);
+  const moanTime = t0 + 0.3;
+  moan.triggerAttack(140, moanTime);
+  moan.frequency.exponentialRampToValueAtTime(310, moanTime + 0.9);
+  moan.triggerRelease(moanTime + 1.1);
+
+  const splashFilter = guardar(new Tone.Filter({ type:'bandpass', frequency:1600, Q:0.8 })).connect(dest);
+  const splashEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.01, decay:0.3, sustain:0, release:0.2 })).connect(splashFilter);
+  const splashNoise = guardar(new Tone.Noise('white')).connect(splashEnv);
+  splashNoise.start(moanTime + 1.0);
+  splashEnv.triggerAttackRelease(0.35, moanTime + 1.0);
+  splashNoise.stop(moanTime + 1.4);
+}
+
+// ═══════════════════════════════════════════════════════
+// 🆕 SONIDOS DE ATAQUE (NIVEL 1) — el golpe básico que ya tiene
+// cada Bestia desde el nivel 1. Cortos y secos: sin la cola larga
+// del sonido de criatura, pensados para repetirse en cada golpe.
+// ═══════════════════════════════════════════════════════
+
+// 🦎⚔️ Lagarto — latigazo de cola + mordisco rápido
+function buildLagartoAtaqueSound(dest, t0, guardar) {
+  const swipeFilter = guardar(new Tone.Filter({ type:'bandpass', frequency:2600, Q:1.2 })).connect(dest);
+  const swipeEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.002, decay:0.12, sustain:0, release:0.05 })).connect(swipeFilter);
+  const swipeNoise = guardar(new Tone.Noise('pink')).connect(swipeEnv);
+  swipeNoise.start(t0);
+  swipeEnv.triggerAttackRelease(0.14, t0);
+  swipeFilter.frequency.setValueAtTime(2600, t0);
+  swipeFilter.frequency.exponentialRampToValueAtTime(900, t0 + 0.14);
+  swipeNoise.stop(t0 + 0.18);
+
+  const snap = guardar(new Tone.Synth({
+    oscillator:{ type:'square' },
+    envelope:{ attack:0.001, decay:0.06, sustain:0, release:0.03 }, volume:-6
+  })).connect(dest);
+  snap.triggerAttack(760, t0 + 0.12);
+  snap.frequency.exponentialRampToValueAtTime(200, t0 + 0.17);
+  snap.triggerRelease(t0 + 0.18);
+}
+
+// 🐝⚔️ Abeja — picotazo agudo con distorsión
+function buildAbejaAtaqueSound(dest, t0, guardar) {
+  const stingDist = guardar(new Tone.Distortion(0.3)).connect(dest);
+  const sting = guardar(new Tone.Synth({
+    oscillator:{ type:'square' },
+    envelope:{ attack:0.002, decay:0.1, sustain:0, release:0.04 }, volume:-9
+  })).connect(stingDist);
+  sting.triggerAttack(1046.5, t0);
+  sting.frequency.exponentialRampToValueAtTime(1568, t0 + 0.09);
+  sting.triggerRelease(t0 + 0.1);
+}
+
+// 🐉⚔️ Dragón Primordial — zarpazo metálico + mordisco grave
+function buildDragonAtaqueSound(dest, t0, guardar) {
+  const clawFilter = guardar(new Tone.Filter({ type:'bandpass', frequency:3200, Q:1 })).connect(dest);
+  const clawEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.002, decay:0.15, sustain:0, release:0.06 })).connect(clawFilter);
+  const clawNoise = guardar(new Tone.Noise('white')).connect(clawEnv);
+  clawNoise.start(t0);
+  clawEnv.triggerAttackRelease(0.17, t0);
+  clawFilter.frequency.setValueAtTime(3200, t0);
+  clawFilter.frequency.exponentialRampToValueAtTime(700, t0 + 0.17);
+  clawNoise.stop(t0 + 0.22);
+
+  const bite = guardar(new Tone.MembraneSynth({
+    pitchDecay:0.06, octaves:4,
+    envelope:{ attack:0.001, decay:0.22, sustain:0, release:0.08 }, volume:-4
+  })).connect(dest);
+  bite.triggerAttackRelease('C2', '16n', t0 + 0.14);
+}
+
+// 🪲⚔️ Escarabajo Bombardero — clics de mandíbula + crujido
+function buildEscarabajoAtaqueSound(dest, t0, guardar) {
+  const clicks = guardar(new Tone.MetalSynth({
+    frequency:1100, harmonicity:3, modulationIndex:16, resonance:2600, octaves:1,
+    envelope:{ attack:0.001, decay:0.03, release:0.01 }, volume:-12
+  })).connect(dest);
+  [0, 0.06, 0.12].forEach(dt => clicks.triggerAttackRelease(1100, '32n', t0 + dt));
+
+  const crunch = guardar(new Tone.MembraneSynth({
+    pitchDecay:0.04, octaves:3,
+    envelope:{ attack:0.001, decay:0.15, sustain:0, release:0.05 }, volume:-8
+  })).connect(dest);
+  crunch.triggerAttackRelease('C2', '32n', t0 + 0.2);
+}
+
+// 🦔⚔️ Pangolín de Obsidiana — raspado de garras acorazadas + golpe sordo
+function buildPangolinAtaqueSound(dest, t0, guardar) {
+  const scrapeFilter = guardar(new Tone.Filter({ type:'highpass', frequency:2000, Q:2 })).connect(dest);
+  const scrapeEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.002, decay:0.14, sustain:0, release:0.05 })).connect(scrapeFilter);
+  const scrapeNoise = guardar(new Tone.Noise('white')).connect(scrapeEnv);
+  scrapeNoise.start(t0);
+  scrapeEnv.triggerAttackRelease(0.16, t0);
+  scrapeNoise.stop(t0 + 0.2);
+
+  const thud = guardar(new Tone.MembraneSynth({
+    pitchDecay:0.1, octaves:4,
+    envelope:{ attack:0.001, decay:0.25, sustain:0, release:0.08 }, volume:-5
+  })).connect(dest);
+  thud.triggerAttackRelease('B1', '16n', t0 + 0.12);
+}
+
+// 🐺⚔️ Lobo Alfa — gruñido corto + dentellada
+function buildLoboAlfaAtaqueSound(dest, t0, guardar) {
+  const snarlFilter = guardar(new Tone.Filter({ type:'lowpass', frequency:800, Q:1.2 })).connect(dest);
+  const snarlEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.002, decay:0.12, sustain:0, release:0.04 })).connect(snarlFilter);
+  const snarlNoise = guardar(new Tone.Noise('pink')).connect(snarlEnv);
+  snarlNoise.start(t0);
+  snarlEnv.triggerAttackRelease(0.14, t0);
+  snarlNoise.stop(t0 + 0.18);
+
+  const bite = guardar(new Tone.Synth({
+    oscillator:{ type:'square' },
+    envelope:{ attack:0.001, decay:0.07, sustain:0, release:0.03 }, volume:-6
+  })).connect(dest);
+  bite.triggerAttack(300, t0 + 0.14);
+  bite.frequency.exponentialRampToValueAtTime(120, t0 + 0.2);
+  bite.triggerRelease(t0 + 0.21);
+}
+
+// 🦎💧⚔️ Ajolote de las Aguas — mordisco húmedo + burbuja
+function buildAjoloteAtaqueSound(dest, t0, guardar) {
+  const snapFilter = guardar(new Tone.Filter({ type:'bandpass', frequency:1400, Q:2 })).connect(dest);
+  const snapEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.002, decay:0.1, sustain:0, release:0.04 })).connect(snapFilter);
+  const snapNoise = guardar(new Tone.Noise('pink')).connect(snapEnv);
+  snapNoise.start(t0);
+  snapEnv.triggerAttackRelease(0.12, t0);
+  snapFilter.frequency.setValueAtTime(1400, t0);
+  snapFilter.frequency.exponentialRampToValueAtTime(500, t0 + 0.12);
+  snapNoise.stop(t0 + 0.16);
+
+  const bubble = guardar(new Tone.Synth({
+    oscillator:{ type:'sine' },
+    envelope:{ attack:0.01, decay:0.1, sustain:0, release:0.06 }, volume:-12
+  })).connect(dest);
+  bubble.triggerAttack(500, t0 + 0.1);
+  bubble.frequency.exponentialRampToValueAtTime(200, t0 + 0.2);
+  bubble.triggerRelease(t0 + 0.21);
+}
+
+// 🦖⚔️ T-Rex Primordial — mordisco brutal que rompe huesos
+function buildTrexAtaqueSound(dest, t0, guardar) {
+  const thud = guardar(new Tone.MembraneSynth({
+    pitchDecay:0.12, octaves:5,
+    envelope:{ attack:0.001, decay:0.3, sustain:0, release:0.12 }, volume:-2
+  })).connect(dest);
+  thud.triggerAttackRelease('A0', '8n', t0);
+
+  const crack = guardar(new Tone.MetalSynth({
+    frequency:500, harmonicity:3.5, modulationIndex:22, resonance:2800, octaves:1.2,
+    envelope:{ attack:0.001, decay:0.22, release:0.1 }, volume:-8
+  })).connect(dest);
+  crack.triggerAttackRelease(500, '16n', t0 + 0.08);
+
+  const growlFilter = guardar(new Tone.Filter({ type:'lowpass', frequency:400, Q:1 })).connect(dest);
+  const growlEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.002, decay:0.25, sustain:0, release:0.1 })).connect(growlFilter);
+  const growlNoise = guardar(new Tone.Noise('brown')).connect(growlEnv);
+  growlNoise.start(t0);
+  growlEnv.triggerAttackRelease(0.3, t0);
+  growlNoise.stop(t0 + 0.35);
+}
+
+// 🐉📄⚔️ Dragón Origami — tajo afilado de la espada de papel
+function buildOrigamiAtaqueSound(dest, t0, guardar) {
+  const swishFilter = guardar(new Tone.Filter({ type:'bandpass', frequency:4200, Q:1.3 })).connect(dest);
+  const swishEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.002, decay:0.14, sustain:0, release:0.05 })).connect(swishFilter);
+  const swishNoise = guardar(new Tone.Noise('white')).connect(swishEnv);
+  swishNoise.start(t0);
+  swishEnv.triggerAttackRelease(0.16, t0);
+  swishFilter.frequency.setValueAtTime(4200, t0);
+  swishFilter.frequency.exponentialRampToValueAtTime(1000, t0 + 0.16);
+  swishNoise.stop(t0 + 0.2);
+
+  const ping = guardar(new Tone.MetalSynth({
+    frequency:2000, harmonicity:9, modulationIndex:10, resonance:4200, octaves:0.9,
+    envelope:{ attack:0.001, decay:0.18, release:0.06 }, volume:-14
+  })).connect(dest);
+  ping.triggerAttackRelease(2000, '32n', t0 + 0.1);
+}
+
+// 🌳⚔️ Titán del Robledal — golpe de rama + crujido de madera
+function buildArbolAncestralAtaqueSound(dest, t0, guardar) {
+  const thud = guardar(new Tone.MembraneSynth({
+    pitchDecay:0.09, octaves:4,
+    envelope:{ attack:0.001, decay:0.28, sustain:0, release:0.1 }, volume:-4
+  })).connect(dest);
+  thud.triggerAttackRelease('D1', '8n', t0);
+
+  const crackFilter = guardar(new Tone.Filter({ type:'bandpass', frequency:1300, Q:2.5 })).connect(dest);
+  const crackEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.002, decay:0.18, sustain:0, release:0.06 })).connect(crackFilter);
+  const crackNoise = guardar(new Tone.Noise('brown')).connect(crackEnv);
+  crackNoise.start(t0 + 0.04);
+  crackEnv.triggerAttackRelease(0.2, t0 + 0.04);
+  crackNoise.stop(t0 + 0.28);
+}
+
+// 🐋⚔️ Orca Abisal — coletazo con splash + mordisco
+function buildOrcaAtaqueSound(dest, t0, guardar) {
+  const splashFilter = guardar(new Tone.Filter({ type:'bandpass', frequency:1800, Q:0.9 })).connect(dest);
+  const splashEnv = guardar(new Tone.AmplitudeEnvelope({ attack:0.002, decay:0.16, sustain:0, release:0.06 })).connect(splashFilter);
+  const splashNoise = guardar(new Tone.Noise('white')).connect(splashEnv);
+  splashNoise.start(t0);
+  splashEnv.triggerAttackRelease(0.18, t0);
+  splashNoise.stop(t0 + 0.22);
+
+  const bite = guardar(new Tone.Synth({
+    oscillator:{ type:'square' },
+    envelope:{ attack:0.001, decay:0.08, sustain:0, release:0.03 }, volume:-6
+  })).connect(dest);
+  bite.triggerAttack(260, t0 + 0.1);
+  bite.frequency.exponentialRampToValueAtTime(110, t0 + 0.16);
+  bite.triggerRelease(t0 + 0.17);
 }
 
 // Renderiza el sonido de una bestia offline (Tone.Offline) y lo descarga como MP3 real
