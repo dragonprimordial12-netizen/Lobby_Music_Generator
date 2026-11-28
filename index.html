@@ -170,18 +170,33 @@ header {
   background:linear-gradient(to right,var(--border),transparent);
 }
 
-/* ── MOOD SELECTOR ── */
+/* ── MOOD SELECTOR (lista compacta) ── */
 .mood-grid {
-  display:grid;grid-template-columns:1fr 1fr;gap:0.6rem;
+  display:flex;flex-direction:column;gap:0.4rem;
   margin-bottom:1.2rem;
 }
+@media (min-width:821px) {
+  .mood-grid {
+    max-height:460px;
+    overflow-y:auto;
+    padding-right:0.4rem;
+  }
+  .mood-grid::-webkit-scrollbar { width:6px; }
+  .mood-grid::-webkit-scrollbar-track { background:rgba(255,255,255,0.03); }
+  .mood-grid::-webkit-scrollbar-thumb { background:var(--cyan-dim); }
+}
 .mood-btn {
+  display:grid;
+  grid-template-columns:auto 1fr;
+  align-items:center;
+  column-gap:0.7rem;
   background:rgba(0,0,0,0.3);
   border:1px solid rgba(255,255,255,0.06);
-  padding:0.85rem 0.5rem;
+  padding:0.5rem 0.75rem;
   cursor:pointer;transition:all 0.2s;
-  text-align:center;font-family:'Rajdhani',sans-serif;
+  text-align:left;font-family:'Rajdhani',sans-serif;
   position:relative;overflow:hidden;
+  width:100%;
 }
 .mood-btn:hover { border-color:var(--cyan-dim);background:var(--cyan-glow); }
 .mood-btn.active {
@@ -190,20 +205,25 @@ header {
   box-shadow:0 0 20px rgba(0,200,255,0.1);
 }
 .mood-btn.active::before {
-  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  content:'';position:absolute;top:0;left:0;bottom:0;width:2px;
   background:var(--cyan);
 }
-.mood-icon { font-size:1.5rem;display:block;margin-bottom:0.3rem; }
+.mood-icon { grid-column:1;grid-row:1 / 4;font-size:1.3rem;text-align:center; }
 .mood-name {
-  font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;
-  color:var(--text);font-weight:600;display:block;
+  grid-column:2;grid-row:1;
+  font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--text);font-weight:600;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .mood-desc {
-  font-size:0.62rem;color:var(--muted);display:block;margin-top:0.2rem;letter-spacing:0.05em;
+  grid-column:2;grid-row:2;
+  font-size:0.6rem;color:var(--muted);letter-spacing:0.03em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .mood-tag {
-  font-size:0.55rem;color:var(--gold);display:block;margin-top:0.3rem;
-  letter-spacing:0.12em;text-transform:uppercase;font-weight:600;
+  grid-column:2;grid-row:3;
+  font-size:0.52rem;color:var(--gold);
+  letter-spacing:0.08em;text-transform:uppercase;font-weight:600;
 }
 
 /* ── COVER STRIP ── */
