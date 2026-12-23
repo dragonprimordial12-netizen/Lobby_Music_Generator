@@ -223,7 +223,6 @@ input[type=range]::-moz-range-thumb {
 .vfx-portada { position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:var(--panel-2);text-decoration:none; }
 .vfx-emoji { position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:4rem; }
 .vfx-portada img { position:relative;height:100%; }
-.vfx-gratis { position:absolute;right:0;bottom:0;padding:0.15rem 0.6rem;background:#06101a;color:var(--green);font-weight:700; }
 .store-links { display:flex;gap:0.7rem;flex-wrap:wrap;margin-top:2rem; }
 .store-btn {
   display:inline-flex;align-items:center;min-height:2.9rem;padding:0.5rem 1.2rem;
@@ -2497,6 +2496,18 @@ async function saveLoopAsMp3() {
 // Para agregar un efecto, copia una línea. 'itch' es el final del enlace de
 // itch.io, 'video' el código de YouTube e 'img' una imagen propia (opcional).
 const VFX = [
+  { emoji:'⛓️', nombre:'Lucero Cazador',
+    desc:'Sello gótico con cadenas que atrapan a la presa, un lucero de hierro en llamas y una cruz carmesí de remate.',
+    img:'Imagen/VistaPrevia_LuceroCazador.jpg' },
+  { emoji:'🐾', nombre:'Presa Génesis',
+    desc:'Garras doradas clavan a la presa, unas fauces de luz la muerden y el suelo estalla en pinchos de ámbar.',
+    img:'Imagen/VistaPrevia_PresaGenesis.jpg' },
+  { emoji:'☄️', nombre:'Embestida Colosal',
+    desc:'Colmillos espectrales envueltos en una onda de choque que dejan un cráter de grietas incandescentes.',
+    img:'Imagen/VistaPrevia_EmbestidaColosal.jpg' },
+  { emoji:'🦴', nombre:'Excavación de Impacto',
+    desc:'Un montículo de tierra con brasa avanza por el suelo y revienta en una corona de espinas de hueso.',
+    img:'Imagen/VistaPrevia_ExcavacionImpacto.jpg' },
   { emoji:'👁️', nombre:'Mandato de los Ocho Ojos',
     desc:'La Araña Soberana ata a sus presas con hilos de seda carmesí y las hace atacarse entre ellas.' },
   { emoji:'🌀', nombre:'Gravity',
@@ -2573,12 +2584,11 @@ function pintarVfx() {
       img.src = v.img || 'https://i.ytimg.com/vi/' + v.video + '/hqdefault.jpg';
       portada.append(img);
     }
-    if(v.itch) portada.append(crear('span', 'vfx-gratis', 'Gratis'));
 
     const cuerpo = crear('div', 'catalog-body');
     const pie = crear('div', 'catalog-pie');
     const itch = 'https://dragonprimordial.itch.io/' + (v.itch || '');
-    pie.append(enlace('catalog-listen', itch, v.itch ? '⬇ Descargar' : '🎮 Ver en itch.io'));
+    pie.append(enlace('catalog-listen', itch, '🎮 Ver en itch.io'));
     if(video) pie.append(enlace('catalog-listen', video, '▶ Video'));
     pie.querySelectorAll('a').forEach(a => a.setAttribute('aria-label', a.textContent + ': ' + v.nombre));
     cuerpo.append(crear('h3', 'catalog-title', v.emoji + ' ' + v.nombre), crear('p', 'catalog-desc', v.desc), pie);
